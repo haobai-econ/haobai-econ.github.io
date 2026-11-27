@@ -116,6 +116,17 @@ footer {
     margin-bottom: 16px;
 }
 
+/* Job Market Announcement */
+
+.profile-right .job-market-announcement {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+
 /* Home page links */
 
 .profile-right a {
